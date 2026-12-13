@@ -1,0 +1,330 @@
+{
+  "categories": [
+    {
+      "id": "global_ai_tech",
+      "title": "一、全球 AI 与前沿科技",
+      "description": "海外顶尖科技媒体、开源飙升榜、新产品与 AI 论文"
+    },
+    {
+      "id": "global_macro_biz",
+      "title": "二、全球宏观、商业与地缘时政",
+      "description": "国际权威财经与时政媒体头条，洞察宏观与跨国产业链变化"
+    },
+    {
+      "id": "global_community",
+      "title": "三、全球高质量社区热议",
+      "description": "一线工程师、研究者与国际社区的真实高赞讨论"
+    },
+    {
+      "id": "cn_finance_biz",
+      "title": "四、国内财经、商业与要闻",
+      "description": "国内主流财经快讯、创投商业与深度要闻热榜"
+    },
+    {
+      "id": "cn_tech_community",
+      "title": "五、国内科技、效率与深度社区",
+      "description": "中文互联网高浓度科技讨论、效率工具与大众焦点"
+    }
+  ],
+  "sources": [
+    {
+      "id": "hacker_news",
+      "name": "Hacker News 热榜",
+      "category": "global_ai_tech",
+      "type": "hn_algolia",
+      "limit": 18,
+      "enabled": true
+    },
+    {
+      "id": "github_trending",
+      "name": "GitHub Trending 日榜",
+      "category": "global_ai_tech",
+      "type": "github_trending",
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "id": "huggingface_papers",
+      "name": "HuggingFace 每日热门 AI 论文",
+      "category": "global_ai_tech",
+      "type": "hf_papers",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "product_hunt",
+      "name": "Product Hunt 每日新品",
+      "category": "global_ai_tech",
+      "type": "rss",
+      "url": "https://www.producthunt.com/feed",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "mit_tech_review",
+      "name": "MIT Technology Review",
+      "category": "global_ai_tech",
+      "type": "rss",
+      "url": "https://www.technologyreview.com/feed/",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "techcrunch",
+      "name": "TechCrunch",
+      "category": "global_ai_tech",
+      "type": "rss",
+      "url": "https://techcrunch.com/feed/",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "the_verge",
+      "name": "The Verge",
+      "category": "global_ai_tech",
+      "type": "rss",
+      "url": "https://www.theverge.com/rss/index.xml",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "ars_technica",
+      "name": "Ars Technica",
+      "category": "global_ai_tech",
+      "type": "rss",
+      "url": "https://feeds.arstechnica.com/arstechnica/index",
+      "limit": 8,
+      "enabled": true
+    },
+
+    {
+      "id": "bbc_world",
+      "name": "BBC World 全球头条",
+      "category": "global_macro_biz",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "reuters_world",
+      "name": "Reuters 路透社 24h 热闻",
+      "category": "global_macro_biz",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=site:reuters.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "bloomberg_top",
+      "name": "Bloomberg 彭博 24h 财经",
+      "category": "global_macro_biz",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=site:bloomberg.com+when:1d&hl=en-US&gl=US&ceid=US:en",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "ft_home",
+      "name": "Financial Times 金融时报",
+      "category": "global_macro_biz",
+      "type": "rss",
+      "url": "https://www.ft.com/rss/home",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "economist_finance",
+      "name": "The Economist 经济学人",
+      "category": "global_macro_biz",
+      "type": "rss",
+      "url": "https://www.economist.com/finance-and-economics/rss.xml",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "wsj_world",
+      "name": "WSJ 华尔街日报全球",
+      "category": "global_macro_biz",
+      "type": "rss",
+      "url": "https://feeds.content.dowjones.io/public/rss/RSSWorldNews",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "cnbc_world",
+      "name": "CNBC 全球市场",
+      "category": "global_macro_biz",
+      "type": "rss",
+      "url": "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100727362",
+      "limit": 8,
+      "enabled": true
+    },
+
+    {
+      "id": "lobsters",
+      "name": "Lobsters 极客社区",
+      "category": "global_community",
+      "type": "lobsters",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "reddit_worldnews",
+      "name": "Reddit r/worldnews",
+      "category": "global_community",
+      "type": "reddit",
+      "subreddit": "worldnews",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "reddit_technology",
+      "name": "Reddit r/technology",
+      "category": "global_community",
+      "type": "reddit",
+      "subreddit": "technology",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "reddit_localllama",
+      "name": "Reddit r/LocalLLaMA (AI 开源)",
+      "category": "global_community",
+      "type": "reddit",
+      "subreddit": "LocalLLaMA",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "reddit_ml",
+      "name": "Reddit r/MachineLearning",
+      "category": "global_community",
+      "type": "reddit",
+      "subreddit": "MachineLearning",
+      "limit": 6,
+      "enabled": true
+    },
+    {
+      "id": "reddit_economics",
+      "name": "Reddit r/economics",
+      "category": "global_community",
+      "type": "reddit",
+      "subreddit": "economics",
+      "limit": 6,
+      "enabled": true
+    },
+
+    {
+      "id": "wallstreetcn_hot",
+      "name": "华尔街见闻·日热榜",
+      "category": "cn_finance_biz",
+      "type": "wallstreetcn_hot",
+      "limit": 12,
+      "enabled": true
+    },
+    {
+      "id": "wallstreetcn_news",
+      "name": "华尔街见闻·全球要闻",
+      "category": "cn_finance_biz",
+      "type": "wallstreetcn_news",
+      "limit": 12,
+      "enabled": true
+    },
+    {
+      "id": "cls_telegraph",
+      "name": "财联社·核心电报",
+      "category": "cn_finance_biz",
+      "type": "cls_telegraph",
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "id": "kr36",
+      "name": "36氪·商业与创投",
+      "category": "cn_finance_biz",
+      "type": "rss",
+      "url": "https://news.google.com/rss/search?q=site:36kr.com+when:2d&hl=zh-CN&gl=CN&ceid=CN:zh-Hans",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "tmtpost",
+      "name": "钛媒体·商业与科技",
+      "category": "cn_finance_biz",
+      "type": "rss",
+      "url": "https://www.tmtpost.com/feed",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "thepaper_hot",
+      "name": "澎湃新闻·热榜",
+      "category": "cn_finance_biz",
+      "type": "thepaper_hot",
+      "limit": 10,
+      "enabled": true
+    },
+
+    {
+      "id": "zhihu_hot",
+      "name": "知乎热榜",
+      "category": "cn_tech_community",
+      "type": "zhihu_hot",
+      "limit": 15,
+      "enabled": true
+    },
+    {
+      "id": "sspai",
+      "name": "少数派·效率与数码",
+      "category": "cn_tech_community",
+      "type": "rss",
+      "url": "https://sspai.com/feed",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "v2ex_hot",
+      "name": "V2EX 今日热议",
+      "category": "cn_tech_community",
+      "type": "v2ex_hot",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家·科技快讯",
+      "category": "cn_tech_community",
+      "type": "rss",
+      "url": "https://www.ithome.com/rss/",
+      "limit": 10,
+      "enabled": true
+    },
+    {
+      "id": "solidot",
+      "name": "Solidot 奇客科技",
+      "category": "cn_tech_community",
+      "type": "rss",
+      "url": "https://www.solidot.org/index.rss",
+      "limit": 8,
+      "enabled": true
+    },
+    {
+      "id": "ruanyifeng",
+      "name": "阮一峰的网络日志",
+      "category": "cn_tech_community",
+      "type": "rss",
+      "url": "https://www.ruanyifeng.com/blog/atom.xml",
+      "limit": 5,
+      "enabled": true
+    },
+    {
+      "id": "baidu_hot",
+      "name": "百度实时热搜",
+      "category": "cn_tech_community",
+      "type": "baidu_hot",
+      "limit": 10,
+      "enabled": true
+    }
+  ]
+}
