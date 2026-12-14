@@ -32,7 +32,16 @@ def _load_seen_urls(now_bj: datetime, keep_days: int = 3) -> dict[str, str]:
     except Exception:
         return {}
     cutoff = (now_bj - timedelta(days=keep_days)).strftime("%Y-%m-%d")
-    return {url: day for url, day in data.items() if isinstance(day, str) and day >= cutoff}
+    return {
+        url: slot_key
+        for url, slot_key in data.items()
+        if isinstance(slot_key, str) and slot_key[:10] >= cutoff
+    }
+
+
+def _previously_seen_before_slot(seen_map: dict[str, str], current_slot_key: str) -> set[str]:
+    """Only treat URLs first seen in earlier slots as '🔥 持续', so same-slot double runs keep '🆕 新增' intact."""
+    return {url for url, slot_key in seen_map.items() if slot_key != current_slot_key}
 
 
 def _save_seen_urls(seen_map: dict[str, str]) -> None:
@@ -78,8 +87,9 @@ def main() -> int:
         print("错误：全部渠道均抓取失败，保留上次 docs/latest.md 不覆盖。")
         return 1
 
+    current_slot_key = f"{now_bj.strftime('%Y-%m-%d')}_{slot_code}"
     prev_seen_map = _load_seen_urls(now_bj)
-    prev_seen_set = set(prev_seen_map.keys())
+    prev_seen_set = _previously_seen_before_slot(prev_seen_map, current_slot_key)
 
     md_text = render_markdown(
         now_bj=now_bj,
@@ -108,11 +118,12 @@ def main() -> int:
     )
     (DOCS_DIR / "index.html").write_text(html_text, encoding="utf-8")
 
-    # Update seen URLs state for next slot freshness tagging
-    today_str = now_bj.strftime("%Y-%m-%d")
+    # Update seen URLs state while preserving first-seen slot for same-slot backup runs
     for res in ordered_results:
         for item in res.items:
-            prev_seen_map[item.url.strip()] = today_str
+            url_key = item.url.strip()
+            if url_key and url_key not in prev_seen_map:
+                prev_seen_map[url_key] = current_slot_key
     _save_seen_urls(prev_seen_map)
 
     print(

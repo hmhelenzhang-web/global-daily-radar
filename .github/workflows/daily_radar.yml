@@ -2,10 +2,15 @@ name: Global Daily Radar
 
 on:
   schedule:
-    # UTC 23:30 = 北京时间 07:30（早报班次，提前 30 分钟抵消 GitHub Actions 队列延迟）
-    - cron: "30 23 * * *"
-    # UTC 11:30 = 北京时间 19:30（晚报班次）
-    - cron: "30 11 * * *"
+    # 避开 GitHub Actions 全球整点/半点拥堵高峰，并提前覆盖 Gemini 定时任务后台预热窗口（早晚各双班保险）
+    # UTC 22:17 = 北京时间 06:17（早报主班）
+    - cron: "17 22 * * *"
+    # UTC 23:07 = 北京时间 07:07（早报补刷/兜底班）
+    - cron: "7 23 * * *"
+    # UTC 10:17 = 北京时间 18:17（晚报主班）
+    - cron: "17 10 * * *"
+    # UTC 11:07 = 北京时间 19:07（晚报补刷/兜底班）
+    - cron: "7 11 * * *"
   workflow_dispatch:
     inputs:
       slot:

@@ -185,8 +185,24 @@ def test_source_isolation_and_rendering():
     assert "latest.md" in html_out and "Hacker News" in html_out
 
 
+def test_slot_aware_seen_urls():
+    from scripts.run_radar import _previously_seen_before_slot
+
+    seen = {
+        "https://yesterday.test": "2026-12-13_pm",
+        "https://today-first-pass.test": "2026-12-14_am",
+    }
+    prev_in_same_slot = _previously_seen_before_slot(seen, "2026-12-14_am")
+    assert "https://yesterday.test" in prev_in_same_slot
+    assert "https://today-first-pass.test" not in prev_in_same_slot
+
+    prev_in_pm_slot = _previously_seen_before_slot(seen, "2026-12-14_pm")
+    assert "https://today-first-pass.test" in prev_in_pm_slot
+
+
 if __name__ == "__main__":
     test_rss_and_atom_parsing()
     test_overseas_fetchers_with_mocks()
     test_source_isolation_and_rendering()
+    test_slot_aware_seen_urls()
     print("ALL PARSER & RENDERER TESTS PASSED!")
