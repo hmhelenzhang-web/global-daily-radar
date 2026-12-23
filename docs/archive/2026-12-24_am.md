@@ -1,7 +1,7 @@
 # 全球全渠道每日热门原始情报（2026-12-24 · 早报班次）
 
-- **抓取时间（北京时间）**：`2026-12-24 01:24:59 (UTC+8)`
-- **覆盖统计**：成功 **34/34** 个渠道，共收录 **318** 条（其中本次 `🆕 新增` **237** 条）
+- **抓取时间（北京时间）**：`2026-12-24 01:52:21 (UTC+8)`
+- **覆盖统计**：成功 **34/34** 个渠道，共收录 **318** 条（其中本次 `🆕 新增` **239** 条）
 - **用途说明**：本页为全自动抓取的原始热榜原料，专供 Gemini 定时任务读取、去重、翻译与深度解读。
 
 ---
@@ -10,24 +10,24 @@
 
 ### Hacker News 热榜（18 条）
 
-- [🔥 持续] **[Starship Caught](https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt)** `▲1637 · 💬918 | 12-23 03:46` — HN讨论: https://news.ycombinator.com/item?id=51012156
-- [🆕 新增] **[Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)** `▲1315 · 💬559 | 12-23 16:07`
-- [🔥 持续] **[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)** `▲751 · 💬94 | 12-23 08:28`
-- [🆕 新增] **[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)** `▲417 · 💬316 | 12-23 16:57`
-- [🆕 新增] **[Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)** `▲366 · 💬106 | 12-23 21:18` — HN讨论: https://news.ycombinator.com/item?id=51022690
-- [🆕 新增] **[Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)** `▲363 · 💬120 | 12-23 14:27` — HN讨论: https://news.ycombinator.com/item?id=51019176
-- [🆕 新增] **[Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)** `▲347 · 💬113 | 12-23 21:19` — HN讨论: https://news.ycombinator.com/item?id=51022703
-- [🆕 新增] **[UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)** `▲310 · 💬41 | 12-23 12:44` — HN讨论: https://news.ycombinator.com/item?id=51018472
-- [🆕 新增] **[Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)** `▲252 · 💬114 | 12-23 15:10` — HN讨论: https://news.ycombinator.com/item?id=51019482
-- [🆕 新增] **[GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)** `▲236 · 💬53 | 12-23 22:42` — HN讨论: https://news.ycombinator.com/item?id=51023701
-- [🆕 新增] **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** `▲199 · 💬45 | 12-23 21:43` — HN讨论: https://news.ycombinator.com/item?id=51022963
-- [🆕 新增] **[Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)** `▲168 · 💬29 | 12-23 15:44` — HN讨论: https://news.ycombinator.com/item?id=51019777
-- [🆕 新增] **[Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)** `▲147 · 💬65 | 12-23 15:02` — HN讨论: https://news.ycombinator.com/item?id=51019417
-- [🆕 新增] **[The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)** `▲130 · 💬58 | 12-23 17:36` — HN讨论: https://news.ycombinator.com/item?id=51020661
-- [🆕 新增] **[Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)** `▲125 · 💬99 | 12-23 19:29`
-- [🆕 新增] **[Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)** `▲106 · 💬82 | 12-23 22:00` — HN讨论: https://news.ycombinator.com/item?id=51023153
-- [🆕 新增] **[Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)** `▲105 · 💬2 | 12-22 13:10` — HN讨论: https://news.ycombinator.com/item?id=51002059
-- [🆕 新增] **[C Appreciation: Curl](https://aartaka.me/curl.html)** `▲81 · 💬10 | 12-22 11:05` — HN讨论: https://news.ycombinator.com/item?id=51001215
+- [🆕 新增] **[Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)** `▲1378 · 💬589 | 12-23 16:07`
+- [🔥 持续] **[Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)** `▲756 · 💬96 | 12-23 08:28`
+- [🆕 新增] **[Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)** `▲438 · 💬333 | 12-23 16:57`
+- [🆕 新增] **[Claude 5.6 kills guaranteed JSON outputs and bills you when it fails](https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html)** `▲404 · 💬121 | 12-23 21:19` — HN讨论: https://news.ycombinator.com/item?id=51022703
+- [🆕 新增] **[Undocumented Hacker News Features](https://github.com/minimaxir/hacker-news-undocumented)** `▲377 · 💬110 | 12-23 21:18` — HN讨论: https://news.ycombinator.com/item?id=51022690
+- [🆕 新增] **[Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)** `▲375 · 💬120 | 12-23 14:27` — HN讨论: https://news.ycombinator.com/item?id=51019176
+- [🆕 新增] **[UTM 5 brings snapshots and disposable VMs to Apple Virtualization](https://github.com/utmapp/UTM/releases/tag/v5.0.8)** `▲312 · 💬42 | 12-23 12:44` — HN讨论: https://news.ycombinator.com/item?id=51018472
+- [🆕 新增] **[GLM-5.4 Weights Released](https://huggingface.co/zai-org/GLM-5.4)** `▲259 · 💬56 | 12-23 22:42` — HN讨论: https://news.ycombinator.com/item?id=51023701
+- [🆕 新增] **[Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)** `▲257 · 💬120 | 12-23 15:10` — HN讨论: https://news.ycombinator.com/item?id=51019482
+- [🆕 新增] **[Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB](https://github.com/erfanzar/inferrex)** `▲213 · 💬50 | 12-23 21:43` — HN讨论: https://news.ycombinator.com/item?id=51022963
+- [🆕 新增] **[Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)** `▲169 · 💬30 | 12-23 15:44` — HN讨论: https://news.ycombinator.com/item?id=51019777
+- [🆕 新增] **[Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)** `▲150 · 💬67 | 12-23 15:02` — HN讨论: https://news.ycombinator.com/item?id=51019417
+- [🆕 新增] **[Shellvetica](https://eieio.games/shellvetica/)** `▲136 · 💬23 | 12-24 01:13` — HN讨论: https://news.ycombinator.com/item?id=51025885
+- [🆕 新增] **[Ask HN: What is your experience with DeepSeek harness?](https://news.ycombinator.com/item?id=51021542)** `▲133 · 💬100 | 12-23 19:29`
+- [🆕 新增] **[The Langlands Lab](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)** `▲133 · 💬61 | 12-23 17:36` — HN讨论: https://news.ycombinator.com/item?id=51020661
+- [🆕 新增] **[Air Force shoots down probable drone suspected of violating Finnish airspace](https://yle.fi/a/74-20263893)** `▲122 · 💬97 | 12-23 22:00` — HN讨论: https://news.ycombinator.com/item?id=51023153
+- [🆕 新增] **[Learn You Galois Fields for Great Good](https://xorvoid.com/galois_fields_for_great_good_00.html)** `▲111 · 💬2 | 12-22 13:10` — HN讨论: https://news.ycombinator.com/item?id=51002059
+- [🆕 新增] **[C Appreciation: Curl](https://aartaka.me/curl.html)** `▲88 · 💬15 | 12-22 11:05` — HN讨论: https://news.ycombinator.com/item?id=51001215
 
 ### GitHub Trending 日榜（15 条）
 
@@ -51,27 +51,27 @@
 
 - [🆕 新增] **[WorkX: A Privacy-first and Cost-efficient AI Assistant](https://huggingface.co/papers/2612.36899)** `🔥93 upvotes | 12-22 03:00` — As desktop agents become increasingly integrated into everyday workflows, their reliance on cloud inference r…
 - [🔥 持续] **[MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction](https://huggingface.co/papers/2612.35593)** `🔥81 upvotes | 12-21 03:00` — Computer-use agents (CUAs) are moving toward real-time human-AI desktop collaboration. However, existing open…
-- [🆕 新增] **[Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://huggingface.co/papers/2612.35514)** `🔥74 upvotes | 12-21 03:00` — We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' r…
-- [🆕 新增] **[AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://huggingface.co/papers/2612.30173)** `🔥53 upvotes | 12-18 03:00` — Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recove…
-- [🆕 新增] **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://huggingface.co/papers/2612.37744)** `🔥35 upvotes | 12-22 03:00` — Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one…
+- [🆕 新增] **[Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots](https://huggingface.co/papers/2612.35514)** `🔥75 upvotes | 12-21 03:00` — We study agentic humanoid robot learning through self-improving motion synthesis, leveraging coding agents' r…
+- [🆕 新增] **[AstraBrain-Agent: Real-Time Agentic Robotics for Concurrent Human Interaction and Standing Roles](https://huggingface.co/papers/2612.30173)** `🔥54 upvotes | 12-18 03:00` — Agentic robotics pairs foundation models with structured runtime harnesses to plan, invoke skills, and recove…
+- [🆕 新增] **[Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](https://huggingface.co/papers/2612.37744)** `🔥36 upvotes | 12-22 03:00` — Mixture-of-experts (MoE) models activate few experts per token yet keep all routed experts in memory, so one…
 - [🆕 新增] **[Looping Can Improve LLM Self-Assessment](https://huggingface.co/papers/2612.36998)** `🔥35 upvotes | 12-22 03:00` — Accurate self-assessment is essential for trustworthy large language models (LLMs), yet the models tend to be…
-- [🆕 新增] **[BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://huggingface.co/papers/2612.35410)** `🔥33 upvotes | 12-21 03:00` — Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the s…
-- [🆕 新增] **[AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://huggingface.co/papers/2612.37602)** `🔥27 upvotes | 12-22 03:00` — We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through…
+- [🆕 新增] **[BeyondDRC: Stress-Testing LLM Agents Against Human Experts in Analog IC Layout](https://huggingface.co/papers/2612.35410)** `🔥34 upvotes | 12-21 03:00` — Passing basic verification covering DRC, LVS, parasitic extraction, and post-layout SPICE simulation is the s…
+- [🆕 新增] **[AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation](https://huggingface.co/papers/2612.37602)** `🔥28 upvotes | 12-22 03:00` — We introduce AlienLab, a benchmark for evaluating whether AI agents can discover new scientific laws through…
 - [🆕 新增] **[RwR: Reconstructing High-Resolution Features without Reconstruction Loss](https://huggingface.co/papers/2612.36271)** `🔥25 upvotes | 12-22 03:00` — Universal feature upsamplers recover high-resolution (HR) features from arbitrary vision foundation models (V…
 - [🆕 新增] **[AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning](https://huggingface.co/papers/2612.31345)** `🔥22 upvotes | 12-18 03:00` — While proprietary vision-language models (VLMs) have demonstrated remarkable performance in robot manipulatio…
 
 ### Product Hunt 每日新品（10 条）
 
-- [🆕 新增] **[Playyy](https://www.producthunt.com/products/playyy)** `12-22 15:01` — Create editable designs, decks & sites on one AI canvas Discussion ｜ Link
-- [🔥 持续] **[Claude 3D Builds](https://www.producthunt.com/products/claude)** `12-22 14:55` — Describe an object and get a 3D model you can print Discussion ｜ Link
-- [🆕 新增] **[RunEvr Collaborative Boards](https://www.producthunt.com/products/runevr)** `12-11 17:29` — Interactive Boards for calls, review and collaboration Discussion ｜ Link
-- [🆕 新增] **[Mistral 5](https://www.producthunt.com/products/mistral-7b)** `12-22 00:03` — Open-weight frontier models for agentic and coding workloads Discussion ｜ Link
-- [🆕 新增] **[Devin for iPhone and iPad](https://www.producthunt.com/products/devin-by-cognition)** `12-23 05:58` — Start, steer and merge coding agent work from your phone Discussion ｜ Link
 - [🆕 新增] **[Perplexity Search API](https://www.producthunt.com/products/perplexity-ai)** `12-22 20:40` — Fast web search for AI agents, rebuilt on 100B+ documents Discussion ｜ Link
 - [🔥 持续] **[Muse Glimmer 1.5](https://www.producthunt.com/products/muse-by-meta)** `12-19 21:15` — Open-weight 30B AI for local coding and agents Discussion ｜ Link
-- [🆕 新增] **[SpareScope](https://www.producthunt.com/products/sparescope)** `12-23 02:04` — Turn a spare phone into a PCB microscope in your browser Discussion ｜ Link
-- [🆕 新增] **[MusicXML Singer](https://www.producthunt.com/products/musicxml-singer)** `12-22 18:03` — Hear every choir part sung, by you or by your AI agent Discussion ｜ Link
-- [🆕 新增] **[Bob](https://www.producthunt.com/products/bob-6)** `12-23 05:58` — Open-source 3D engine your AI agent can drive Discussion ｜ Link
+- [🆕 新增] **[Cherrypick](https://www.producthunt.com/products/cherrypick-2)** `12-22 21:29` — Turn visual references into AI-ready design instructions Discussion ｜ Link
+- [🆕 新增] **[HNPeek](https://www.producthunt.com/products/hnpeek)** `12-22 20:57` — A friendlier way to read Hacker News’s comment section Discussion ｜ Link
+- [🆕 新增] **[YoLearn Live Tutor](https://www.producthunt.com/products/yolearn-voice-tutor)** `12-18 09:03` — Live AI tutors who talk, sketch & teach from your textbooks Discussion ｜ Link
+- [🆕 新增] **[Things MCP](https://www.producthunt.com/products/things)** `12-23 02:59` — Let your AI assistant organize your to-dos in Things Discussion ｜ Link
+- [🆕 新增] **[RunEvr Collaborative Boards](https://www.producthunt.com/products/runevr)** `12-11 17:29` — Interactive Boards for calls, review and collaboration Discussion ｜ Link
+- [🆕 新增] **[Playyy](https://www.producthunt.com/products/playyy)** `12-22 15:01` — Create editable designs, decks & sites on one AI canvas Discussion ｜ Link
+- [🆕 新增] **[Statefold](https://www.producthunt.com/products/statefold-2)** `12-20 16:33` — Run Claude Code, Codex and more in the cloud, on your plan Discussion ｜ Link
+- [🔥 持续] **[Claude 3D Builds](https://www.producthunt.com/products/claude)** `12-22 14:55` — Describe an object and get a 3D model you can print Discussion ｜ Link
 
 ### MIT Technology Review（8 条）
 
@@ -99,7 +99,7 @@
 
 - [🆕 新增] **[Samsung’s new stove will watch your pot so it doesn’t boil over](https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration)** `12-24 00:46` — Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans…
 - [🆕 新增] **[Anthropic’s AI models could get better at evading oversight, safety researchers warn](https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards)** `12-24 00:24` — Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at…
-- [🆕 新增] **[2026, shipped](https://www.theverge.com/verge-product-updates/1060629/2026-shipped)** `12-23 06:30` — I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and…
+- [🆕 新增] **[2026, shipped](https://www.theverge.com/verge-product-updates/1060629/2026-shipped)** `12-24 01:29` — I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and…
 - [🆕 新增] **[Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off today](https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale)** `12-23 23:15` — Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’…
 - [🆕 新增] **[Claude is refusing to do a ton of math now](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now)** `12-23 23:30` — On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable…
 - [🆕 新增] **[Werwulf is Robert Eggers’ nastiest nightmare yet](https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers)** `12-23 23:26` — Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messe…
@@ -108,14 +108,14 @@
 
 ### Ars Technica（8 条）
 
+- [🆕 新增] **[Researchers find many papers have randomly generated data](https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/)** `12-24 01:50` — Only a subset of cases present the random data as genuine, though.
+- [🆕 新增] **[Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”](https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/)** `12-24 01:22` — Feared China crackdown on rare earths could slow chip production globally.
 - [🆕 新增] **[Roku's home screen is recommending Fox apps following acquisition](https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/)** `12-24 01:20` — Users can opt out of recommendations.
 - [🆕 新增] **[US AI regulations, from principles to (a lack of) actions](https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/)** `12-24 00:01` — Dr. Alondra Nelson talks about how the US might handle AI regulation.
 - [🆕 新增] **[Starship’s triumph in Texas this week is a victory for NASA, too](https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/)** `12-23 23:34` — Starship may be an absurd lunar lander, but NASA needs it to succeed.
 - [🆕 新增] **[We found the crypto wallets used to funnel hundreds of millions to Trump and his sons](https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/)** `12-23 23:30` — Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.
 - [🆕 新增] **[Slate starts truck production, says deliveries will start in 2026](https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/)** `12-23 22:41` — Now it’s time to see how many of those preorders turn into real orders.
 - [🆕 新增] **[Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit](https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/)** `12-23 20:00` — Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resource…
-- [🆕 新增] **[Ars Technica's top video games of 2026](https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/)** `12-23 20:00` — Wait, were there games released this year that weren't GTA VI ?
-- [🔥 持续] **[NASA schedules emergency spacewalks for space station due to thermal issue](https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/)** `12-23 07:14` — Historically, NASA has moved quickly to address issues with the cooling system.
 
 ## 二、全球宏观、商业与地缘时政
 
@@ -134,22 +134,22 @@
 
 ### Reuters 路透社 24h 热闻（10 条）
 
+- [🆕 新增] **[SpaceX says Starlink was extensively used by unauthorized drones in Ukraine - Reuters](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5)** `12-24 00:47` — SpaceX says Starlink was extensively used by unauthorized drones in Ukraine Reuters
 - [🆕 新增] **[France advances 2027 presidential election by a week - Reuters](https://news.google.com/rss/articles/CBMilgFBVV95cUxOd3RydV9EckZIc2dOa0xuTnpNMWszbTRvSWJRdWx3WGZkd09mWnk0SkVqdW5aWVdMdWJ5YlIxMjNwbWg1bkc2dWU4MFdqem0wS09qdnBwZFVPUWM0TXpwVVc5X1gwYzFEak1tSjFZOW16WEl6Wm1lR3hpelBiRmIyc3ZJeTBNWDdVSXMzMGM3R1RtUWVnbEE?oc=5)** `12-24 00:28` — France advances 2027 presidential election by a week Reuters
 - [🆕 新增] **[Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer - Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUszMHprQ0VsMVFpbzZiOGRTSFNoS1FocGlBV1FUOXVmSE1DS09VYk0yWjhxQ3pNelZTZ0ROaUdmbXdtR3ZvczJwRDZSMWg0bi1kamVQMkU2R0FSTUwtMGxfTzBlZ3M0NDRvYkZaVnNXc2FtdVRSQjZxUFpOSzBGaUhWV1M4eW5vdE9EcVFWQW9DaEJuNjd4c0dZZUNkRnZQSWNFTnpCYnNGenRaSmcyTVFVcUJGZlFhQjRoTXUtSQ?oc=5)** `12-24 00:49` — Altria, Japan Tobacco lift Imperial bid to $38 billion with 'final' offer Reuters
 - [🆕 新增] **[Russia's oil and gas revenue seen at six-year low despite price surge - Reuters](https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5)** `12-23 22:43` — Russia's oil and gas revenue seen at six-year low despite price surge Reuters
 - [🆕 新增] **[2027: The year of unfinished wars? - Reuters](https://news.google.com/rss/articles/CBMif0FVX3lxTE1YSGs1c1ZfS1h0RDFablRuVXlOUEtXNmpWYW9kWVRERFVFcndBV2VhRFBxVXdMT0MzUkdWZFhfSGMzdmN2eGlSME44RGRjQzNkYlN0UmdIRmJNRHAyTFdFNkxfcF9yY3hIUE5NRHZHZjIyanVxSGlqVUNYd09aak0?oc=5)** `12-23 22:47` — 2027: The year of unfinished wars? Reuters
-- [🆕 新增] **[Finland shoots down flying object in latest security scare - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5)** `12-23 23:58` — Finland shoots down flying object in latest security scare Reuters
-- [🆕 新增] **[Death toll from landslide in southern Peru climbs to 34 - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzdmdmxhOWVXdzgzZWpBQnNBSllUWVRCTVBZOTk3eF9mMjA1elVpTTlQZHZiU0ZNN01CRE1pSDVTYndndjRQMk9BSzN3YnpPTzd4cGg3U0E4RUZpb1pwdk5TUkVRdHZpZjRXLTROeWxaUGlpSzhYZ183d2Y1dS0xRHFPYl9qaDhGNmg3eVJNVlA1UmxBMmpwZ1pWY25NWHN5dnFR?oc=5)** `12-23 21:07` — Death toll from landslide in southern Peru climbs to 34 Reuters
+- [🆕 新增] **[Finland shoots down flying object in latest security scare - Reuters](https://news.google.com/rss/articles/CBMivAFBVV95cUxNNlF1Y01QVDJnMjNvMl9HYkhqWHpEazBkdjFDSmllUjhCeDJVbGZjWUotVm9mczhjaXFBeDdSUmV4WkVxbG5UbkhpeTRVWGw3VWlLaVlDLXhWWUZ2R3NwRHBpUExfQ1I3Z3VCaFBXVUF5eWNGTlJnenMwMUM4YTdBYjdrYk1fVGc5aWloREt3NGRnejVFdEcwVGV3b19tMEhXOUVKbV9kdW16QWxUZkI4bDFwZ0VWMGxZcEhtbA?oc=5)** `12-24 01:18` — Finland shoots down flying object in latest security scare Reuters
+- [🆕 新增] **[Meta smart glasses could face Dutch ban over privacy backlash - Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5)** `12-23 22:01` — Meta smart glasses could face Dutch ban over privacy backlash Reuters
 - [🆕 新增] **[Spain boycotts 2027 Eurovision contest over Israel's presence - Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxQUVloYW9Pa2pxSU9ReDNfTTNvUHpJbUtxVFFJWE0tcWJhRlhmZmtZR2I5ZDkxUFJSbjZqUS1WNkRCMDlBU2JnOXFhRVBZeDFSbnBNaDdQYVhaSzhMQkZCV2dmT05kY2tRc3l2by1CSW41ZERienFLSGhrUU80eW44SmZtWXZKSTZhRzh6eEhrMGtmY01FYU5lOXBUdGJQTlNWbXBORFp5bHFLR1huM25vYlY1a1Q?oc=5)** `12-23 20:43` — Spain boycotts 2027 Eurovision contest over Israel's presence Reuters
-- [🆕 新增] **[Trump to sign first farm bill since 2018 at Mar-a-Lago - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5)** `12-23 19:49` — Trump to sign first farm bill since 2018 at Mar-a-Lago Reuters
+- [🆕 新增] **[Death toll from landslide in southern Peru climbs to 34 - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxPQzdmdmxhOWVXdzgzZWpBQnNBSllUWVRCTVBZOTk3eF9mMjA1elVpTTlQZHZiU0ZNN01CRE1pSDVTYndndjRQMk9BSzN3YnpPTzd4cGg3U0E4RUZpb1pwdk5TUkVRdHZpZjRXLTROeWxaUGlpSzhYZ183d2Y1dS0xRHFPYl9qaDhGNmg3eVJNVlA1UmxBMmpwZ1pWY25NWHN5dnFR?oc=5)** `12-23 21:07` — Death toll from landslide in southern Peru climbs to 34 Reuters
 - [🆕 新增] **[Kremlin says Russia will stick to holiday ceasefire if Kyiv does too - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxQYjlRMFd2bl9VdE1hVVJkV0Y0VEx4RFphemNtNzhUV0VzTG1zZUJkdzQwbVN1WUctNU1kTHB1NkxjMzVNcDdGSkZ6SUx4MUJvLTNxZEttM3Y0SWVneHFfaFlKaG9KNmxaZHJNMWg1STIwQWJXS2FYY3Jfb1JoS1k0WG9LdG5IcE5BVmRZQUJzUjJYYjFUMnJoRHZmWTdnQQ?oc=5)** `12-23 20:45` — Kremlin says Russia will stick to holiday ceasefire if Kyiv does too Reuters
-- [🆕 新增] **[Israeli strikes kill five people in Gaza, health ministry says - Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSkNiTVB6bUF0bjRXUVp2aXluREZqR2NpQ243Mk5ZRzl4aGxxOXZyWWZIQnRDV1pnQWsxZlJRTFItRFJUSzZnSHVudE9ZTFpSSWpXb1NkdV94eTBGZEgyTWZhZmFKMG4xNVdyOUVVdU1ja3M5V3FhY0tOUi1FVTV2cFo4dm5GYVVDa09vWnUxY0tSTVdTSVR3X2l0UXh3ckczeUREZHRKVlI5YWNLdFRBeHhR?oc=5)** `12-23 22:39` — Israeli strikes kill five people in Gaza, health ministry says Reuters
 
 ### Bloomberg 彭博 24h 财经（10 条）
 
 - [🆕 新增] **[Warren Asks Watchdog to Review Integrity of Statistical Agencies - Bloomberg.com](https://news.google.com/rss/articles/CBMitgFBVV95cUxPbkpWSnpJeE8zdDRWdmdYQThMa1AxUFlTTWREcWxqcS1NQzhIUmdNOTR6b3A0RVJueE5vbFA1SE1yZHZuUTc2U0ZwSEtrODZiVlhLOUc1RWxhcS1yWHZSa1huVnN3bFhLckNNc0ZCQXN4c0lyN1M0ZmZXTU9CdThWWXl6YnJzZEM1MjREbHRUZWNRdjBoQ0NtbjJvYVA5YkdaRHVXR2pVMjFDNWpWVkhmQUhVR0V3QQ?oc=5)** `12-23 23:35` — Warren Asks Watchdog to Review Integrity of Statistical Agencies Bloomberg.com
-- [🆕 新增] **[US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5)** `12-23 23:54` — US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% Bloomberg.com
 - [🆕 新增] **[US New-Home Sales Slump to Slowest Pace in Four Years - Bloomberg.com](https://news.google.com/rss/articles/CBMisAFBVV95cUxOX1ZpU2R3ZlRQV3B1YUNmcV9QZDN4cS1oRXFVS0pZb05uYWRlYm9wdzRqcmZqRWpPUnk4MHA5U3ZHd1drTXFjdEVqdUFMejFtQjFiMzRnUnpFY1pWNXBDZGx2ckxjckhWQko1ZEI0LUVRY2tqWHEwallHQzd4VDVRN29hamF0NXFSbTU2anpPY0liY0dsNWVBUUVuWC1VNjhJYXRlNEVzbHJ6VmMzYkVFMA?oc=5)** `12-24 00:16` — US New-Home Sales Slump to Slowest Pace in Four Years Bloomberg.com
+- [🆕 新增] **[US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxNaDBqa0pNb2hsZFY2bDVBdUEwMzRqWmFoSkhwNHdWclFHaUJHV3drUl9pN1BjZzl2cDI5dmVncWJuaXJUV1BudXdJdkk2T3lFUlAxWWxhVXVQTzJjU1NDMXFoamhUeTBVMnp1Umc1SHVGWUxvcVZrZGJiWmlEdEFTRGR3cUtjRmNRZnl2eHVkZmdnektFSHVWRG16WnFTS2FiLWxkc3Q1SE8tWFpwY0E?oc=5)** `12-23 23:54` — US Consumer Spending Picks Up, Core PCE Inflation Rises 0.2% Bloomberg.com
 - [🆕 新增] **[Finland Shoots Down Suspect Drone or Missile in Its Airspace - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxNelZjalI0dU1SUmF5WUJSSDZoYkdGdDdDVGtIcU9CUnlrb05jZ3JpXzRpdkg4U24zS2p1Q0pGLUczRXBaWlAwNkF3QkZTM29xNmI3eDk4M0ttbDRTVW5pNWVVSHA2Y0I1dGpyQkxRdUNSQnRKNGZBN3RqUm8xZC0tVjFOemU1V1FXUjdkMURjVWZCck5BVFRLT1JDRWw5U085THRJN0hJNUNveWxfUEMxNUYxbXU?oc=5)** `12-23 22:41` — Finland Shoots Down Suspect Drone or Missile in Its Airspace Bloomberg.com
 - [🆕 新增] **[Turkey to Sell Warship, Drone Defenses to NATO Ally Romania - Bloomberg.com](https://news.google.com/rss/articles/CBMirgFBVV95cUxPclphU2RGcHdURWxhYzdGSW1zNWV4UlhaV1B4b0lpWTlNa1REc2Z4SmU1TGdEWFRJbUZpSWhsdjZvVzZrcnlidUxVakd5UWRZTnlZbVBnTnY2YThGejQteFJNTnVheHlCSWEzckdKa0RTVUJXY3oyd0pJeEJhLVRFcDBBZmMyVmc0R2dtX1JnN2hTWDY2V3hFQU1vQXFDeGNuQTNzQ20zZHU2TG5Cemc?oc=5)** `12-23 20:47` — Turkey to Sell Warship, Drone Defenses to NATO Ally Romania Bloomberg.com
 - [🆕 新增] **[Icahn Is Down $25 Billion, Deep in Debt and Spoiling for a Fight - Bloomberg.com](https://news.google.com/rss/articles/CBMiuAFBVV95cUxPazIwRmRueS1ueHBPSlJFVS1UTXhKemRKMFFpeGVRcWVSVm1aNzlYMXBiYWRxVjJQY0ZRQnV0UTc1RVNaOV9WR1I0SGkwZDRGSG9FSldJa3lnbkVEVkN3Y1ZRajdSTDFGMkxjZ25wWkJDUi1DVE9sVDhib0NHUWVmRGJOMGNlMXpTTWF2cmE5aVVVc1E1cHVBa2g2N3BJMlVpUXdFcTkwT0ZvXzhkWGJGaTZzc0Z4Y0J6?oc=5)** `12-23 21:00` — Icahn Is Down $25 Billion, Deep in Debt and Spoiling for a Fight Bloomberg.com
@@ -200,22 +200,22 @@
 - [🆕 新增] **[UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power](https://www.cnbc.com/2026/12/23/trump-crypto-world-liberty-financial-uae-spy-sheikh.html)** `12-24 00:40` — A UAE sheikh has exited his position in the Trump family's World Liberty Financial crypto venture before Demo…
 - [🆕 新增] **[Investors who lost faith in the bull this year paid the price](https://www.cnbc.com/2026/12/23/-investors-who-lost-faith-in-the-bull-this-year-paid-the-price.html)** `12-24 00:44` — Investors who missed the S&P 500’s 10 best trading days this year would have suffered a 16% loss, according t…
 - [🆕 新增] **[ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia](https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html)** `12-24 01:10` — ASML is pushing back against U.S. legislation that could restrict its ability to sell and service certain chi…
-- [🆕 新增] **[A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race](https://www.cnbc.com/2026/12/23/jj-ramantamig-multiple-myeloma.html)** `12-23 21:51` — J&J's experimental drug, ramantamig, is the first trispecific to enter late-stage development in multiple mye…
+- [🆕 新增] **[Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts](https://www.cnbc.com/2026/12/23/trump-farm-bill.html)** `12-24 01:36` — Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recip…
 
 ## 三、全球高质量社区热议
 
 ### Lobsters 极客社区（10 条）
 
-- [🆕 新增] **[Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)** `▲51 · 💬15 | 12-23 22:38` — 标签: meta, security
-- [🔥 持续] **[The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)** `▲105 · 💬41 | 12-23 02:05` — 标签: rust, security
+- [🆕 新增] **[Please just email me security reports](https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports)** `▲56 · 💬17 | 12-23 22:38` — 标签: meta, security
+- [🔥 持续] **[The Rising Cost of Securing hyper](https://seanmonstar.com/blog/rising-cost-of-hyper-security/)** `▲105 · 💬42 | 12-23 02:05` — 标签: rust, security
 - [🆕 新增] **[Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling](https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/)** `▲18 · 💬11 | 12-23 13:52` — 标签: compsci
-- [🔥 持续] **[Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)** `▲47 · 💬6 | 12-23 05:30` — 标签: networking
+- [🔥 持续] **[Spritely Goblins v0.19.0: End-to-end encrypted relays](https://spritely.institute/news/spritely-goblins-v0-19-0-end-to-end-encrypted-relays.html)** `▲50 · 💬6 | 12-23 05:30` — 标签: networking
 - [🆕 新增] **[Predictive store forwarding on Zen 3](https://hexrat.cc/pages/blog/2026_12_23)** `▲5 · 💬0 | 12-23 22:20` — 标签: compilers, hardware
 - [🔥 持续] **[AI in programming languages theory: a position paper](https://www.irif.fr/~scherer/ai/position-paper/ai-position-paper.pdf)** `▲51 · 💬32 | 12-22 18:59` — 标签: ai, pdf, plt
 - [🆕 新增] **[why c can get away with incomplete arrays being a "real type" but hare can't](https://sebsite.pw/w/20260910-incompletearrays.html)** `▲9 · 💬4 | 12-23 13:12` — 标签: c, plt
+- [🆕 新增] **[What the hell happened to SkyMall's IP addresses?](https://quin.fyi/posts/skymall.html)** `▲1 · 💬0 | 12-24 01:31` — 标签: networking
 - [🆕 新增] **[The Linn Rekursiv Story](https://www.merlintec.com/old-self-interest/msg00259.html)** `▲5 · 💬1 | 12-23 20:30` — 标签: hardware, historical, osdev
 - [🆕 新增] **[Executable PNGs for bare-metal Piet programs](https://goliath32.com/blog/piet.html)** `▲8 · 💬0 | 12-23 11:02` — 标签: art, osdev
-- [🆕 新增] **[Fast ISO Week Date Algorithms](https://www.benjoffe.com/fast-iso-week-date)** `▲14 · 💬0 | 12-23 11:05` — 标签: math, performance
 
 ### Reddit r/worldnews（8 条）
 
@@ -234,10 +234,10 @@
 - [🆕 新增] **[X Is Down for Everyone - Reddit](https://news.google.com/rss/articles/CBMiggFBVV95cUxNMmRLMVNfdGo5Q2YxaTBVT3Y4TFd5cWJjN0VCLXdjaDR0ZHp2MkQybTR2N18ybWJuaUhJZlBRLVVVLVo0d0UxbXdGd1oxZXc4MzRFb2pXWGgtcEdBSHVNRmtjNlFrR1FMclMxU0NfZ0ZOeWoxTUhXYU9fR0tidXM1SXZ3?oc=5)** `12-23 03:20` — X Is Down for Everyone Reddit
 - [🆕 新增] **[U.S. Chips Powered Iranian Drones That Attacked American Forces (Gift Article) - Reddit](https://news.google.com/rss/articles/CBMioAFBVV95cUxPYUZWb3dFdVVLYUFoR080S01penhoT2JpRjAwUmNGUGhhNm9FTlctM0ZycTVPdjVYR1hvcC1jeTFnS0pBUDd4ZEZpdExtNl9oSGFFb3JNUU93aktwc0ltc000N2JNR2lvZ2NmUjJpUUhYNHhlclVRM2ROWjJsTXRReGF2RmVnTDY1UENEWGNNSlgtaHMta0tpZ3cwQzU0ZVlj?oc=5)** `12-23 05:47` — U.S. Chips Powered Iranian Drones That Attacked American Forces (Gift Article) Reddit
 - [🆕 新增] **[Anthropic expects self-improving AI to arrive by next summer - Reddit](https://news.google.com/rss/articles/CBMiowFBVV95cUxNb19OaVRXYWxPdmVmSEdNTEY4eDQ1a2EzOXFVWlU0QTJkNU5DOHhYWTNNZFJPc2ZYVU5IaUtsck1LTzI4YWRNMUhjTjA1TnV0ZGNuZ3lNUC1jdThSVVZTTms4Unp1cnhkQi00NnE1enFtU2Y0ZmxjREhia0hoN3hTSUlNSHZ3MXFWRURXWi1EQzdzY2tTaVI2eUozMVVRLXRnWnpN?oc=5)** `12-22 13:23` — Anthropic expects self-improving AI to arrive by next summer Reddit
+- [🆕 新增] **[Oracle’s Debt-Fueled AI Bets Have Wiped $86 Billion From David Ellison's father and Skydance owner, Larry Ellison’s Fortune In 2026 - Reddit](https://news.google.com/rss/articles/CBMipAFBVV95cUxPbERXS1QtWEotQkhRWk51dXZoR0FTVWJlNDBVNG5sSzJYN3V1Y3ZLOGF4MVBaOUVkSWp6a1NLTy1QQ0xNS19FOVZQMmpRZFliaE5EaXVsdmlELXE5NmY2TlJnRkJkbmsxTFp2R3hLNm5za3VPMU11emJSQk1HbnhkcTYtUllGajlTVXdGOGdHa19sZHVaYkY1cFF3blp6bjV6M1FBRg?oc=5)** `12-24 00:46` — Oracle’s Debt-Fueled AI Bets Have Wiped $86 Billion From David Ellison's father and Skydance owner, Larry Ell…
 - [🆕 新增] **[D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years - Reddit](https://news.google.com/rss/articles/CBMioAFBVV95cUxPQkhidnFwTEs1ellRcmJlcmhFc3RNeUREZHNzTmk5SWkxY2VDVnlJam1CRzBZeFMyTE9NSUl0ZjlXUGhjN0pta3N0NnBoWnotZ1Nhc2tUWFNaN3dhZ250MDVxUDRsNmpLZ3RMc2dWVXpZZlBaLXBaeTZ4c2VBUFhGcER6elVNY3JkMlFIWjdTeW5wbWhEV1FRai1KN2lLZGZQ?oc=5)** `12-23 19:23` — D-Wave CEO warns quantum computers could break today's encryption in just 5 to 7 years Reddit
 - [🔥 持续] **[Chastened by the US midterms, data center industry tries to win over wary Americans - Reddit](https://news.google.com/rss/articles/CBMipgFBVV95cUxQSUswY0txNi1kWXBDNkJWVWYtRFQ4aHEydkw2c015N3U5Z25FdWdNU0U3c3gtd1B0UEFWZU11Y3VHLTVzNmp2cS1CRU5CZElaNlZUa0RXanNSa2dEdERwd3E1ZjZlMGFielVFbkYyNjUtclRUTzhfeFVSTGFOUEFIUjY0RDRkZjJKZ0RqcmlqNTBoTlUtVGhSSlg3YVVqRl9zOTFnWGdR?oc=5)** `12-22 21:29` — Chastened by the US midterms, data center industry tries to win over wary Americans Reddit
 - [🔥 持续] **[Robots build solar farms as U.S solar power growth faces labor shortage ｜ One robot can install 600 solar panels per day in tandem with a h…](https://news.google.com/rss/articles/CBMipgFBVV95cUxNNmhmUjFPeEpZUWtQMUlieFlOZmR4dGV2OWtKelczWmhCOWJZbGliUmpSRjVPdkg1Nnc4cWFvY08tbzRobkptRmEzaTVucFJROFJaYnZ0LW9vdDlyc1NIalhTU0o2Yjk4RnNKNFpBSlZuLXNzXzBFc0djZFRydmlWQXBKYVdrLUdINHVQMF8xcHFSZGdoMF9BWVhKclJwZ1F0clZEMDdR?oc=5)** `12-22 06:12` — Robots build solar farms as U.S solar power growth faces labor shortage ｜ One robot can install 600 solar pan…
-- [🆕 新增] **[One of the biggest supermarket chains in Argentina has site down for +3 days after a cyberattack in holidays season, while another chain fe…](https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjRnUmo3QzRmRkRmOXFFX0xPOWpmWDhLdjhhd3U2UHVLRFM2bmltcmhvT2xKYkNRQ2FkVDhlLUN2NzU0M3luWTFocVpLNzZ2WkptbXlUWjhRV0EtRWJiLVM3LUVDaTlMVkVYU1pHS2VNSTdNem1KMzdINGtJUmJxTm1KUGtwQ0NRTDBfX2dHblhiMlRRcmd6RW93?oc=5)** `12-22 23:38` — One of the biggest supermarket chains in Argentina has site down for +3 days after a cyberattack in holidays…
 
 ### Reddit r/LocalLLaMA (AI 开源)（8 条）
 
@@ -245,10 +245,10 @@
 - [🆕 新增] **[Huggingface introduced a local LLM leaderboard and it's extremely promising - Reddit](https://news.google.com/rss/articles/CBMiogFBVV95cUxPekNvZ0JnVkF5Z3ViTWFXQVRZOHJaRUhhaDZfR0gyQ0pYWGhSSU0zcDNXWjVWYlM0eUdxZGl0TzFUQ0xtLWlHcHowaHhTeDdoRzh4NkdrZmF0UFlGc0ZxclJzS3JpbXljRzBsUWliX2lOa0RaYWQyRVloWkRVbUhsN0NfaFlOOWd1WkxpcGVpT2V4NGdmN19TZUxEeUVKMUhXX2c?oc=5)** `12-23 03:45` — Huggingface introduced a local LLM leaderboard and it's extremely promising Reddit
 - [🔥 持续] **[155k parameter tsundere model capable of multi-turn english conversation natively fp4. Runs on calculator. - Reddit](https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFVjTE82Z1hIRTAzQ2J5S09yczNxdFNEZndwTUhiZ3RQREp3ZTA2UFJvd2hGSzRQbWNjY045SURSSktwTkJhekt4SjZRVGo2UWZsWE1aSVhaZV9mYU1vUWFncWRsX3cwUzNaVF9qVTF1aUFMRzNPTzZWQ09vZWNMYXV5M1pyMEo4aHVLMFQ4V2VaOVlPcGJjS0ZB?oc=5)** `12-23 03:06` — 155k parameter tsundere model capable of multi-turn english conversation natively fp4. Runs on calculator. Re…
 - [🔥 持续] **[I booted my phone into an LLM with no operating system: Qwen3.5 0.8B on a bare Snapdragon 870 - Reddit](https://news.google.com/rss/articles/CBMiowFBVV95cUxNS24xUElEeW1ycG5iODBJVGVwNEstMkF5WGhMa2RpUFU5RWVFcDJDNmx5bDhtVERyeldyTEdSMHFJWFI1ZVQwbWxOMVM3MWxiU2pNMlRILUloUVF2SmhsN184VVhtN1AyX3dKUWNoc05FTzB1ZVFKLUJ0NjhvWU9qc2hlem9WOUgxbnhFdzZzaWhyNXB5SUdEWXdSYk14ODlwckx3?oc=5)** `12-22 12:45` — I booted my phone into an LLM with no operating system: Qwen3.5 0.8B on a bare Snapdragon 870 Reddit
-- [🔥 持续] **[Mistral 5 flash dangerously close to Fable 5 on Agent Arena. Beats kimi k3.1 and DSv4.1F 1214 - Reddit](https://news.google.com/rss/articles/CBMiowFBVV95cUxNT0RlWGRCU2p4VldzWTdqSXFpanZoRHJyZnMyTmpUX0JLNjlGQUx6ZG1IbGtGT28wUERGdlh5bkkwcFB0dHMyendnWFg0S21BS0dtMXFSdlN6SnE2bTMzOXhLTG0tN1JyaFlNNE1yZFNoN0FkVDVEeThCT2FTN2lVczFnUjJWZU5MMWFwZmRKelJFOEgybllmclk2dnlBTWNLeWpv?oc=5)** `12-22 01:48` — Mistral 5 flash dangerously close to Fable 5 on Agent Arena. Beats kimi k3.1 and DSv4.1F 1214 Reddit
 - [🔥 持续] **[[Release] Muse Glimmer 1.5 30B GSQ-RCO - Reddit](https://news.google.com/rss/articles/CBMikgFBVV95cUxNcURxZzJ3cjNydzFEWE1yQ2pfcHN5d1pIVE1vZkIwWE9ISXJEQnQ0cmt2S1FhTmNVdVh3VmY4TmFwMFBpQ3RfOHh5RVduaU9EWnlHTDZCTVhYdHhIM0l6eEFjUnA4a3lUaGFzRUtuQWVvWUE1bFVoR2ZSUlgyUVlvM2VJdHNfbGhVWG5NN2xIeHVWZw?oc=5)** `12-22 07:13` — [Release] Muse Glimmer 1.5 30B GSQ-RCO Reddit
-- [🆕 新增] **[Meet Kimi K3.2 Flash - Model weights to be released in coming weeks - Reddit](https://news.google.com/rss/articles/CBMipAFBVV95cUxPUzFDMHgtbkptdTlZNl9qT3dDOW5Da3RWRlBvT1JYZGlwTUVaTDZDN2JseDZXWDBMVjl5Ni1rYnFxX1UweEFXOUNueTA2b2FPMF9vZzczZm1ZWERxYWlMc2h0M3NRMHBkVkJxTXM4dFdDTzhJZGs4a2VCb2F6U01aNlZnNGliR1luQVBBRG8wTGk2MUJUUVh5M3ZlOFhUWlMyOVFHRw?oc=5)** `12-22 10:46` — Meet Kimi K3.2 Flash - Model weights to be released in coming weeks Reddit
 - [🔥 持续] **[Even more reasons for open weights models to succeed - Reddit](https://news.google.com/rss/articles/CBMinwFBVV95cUxOblVwcVFoSXZVT1A0VmdCQWduWkRYSGVWSW5fOExaNXhudENTQlVHcGM5WFVwZ3I5UXRidC1CLUY2N2FJNzlwRC1MdVpoZWZLdElYRHlBS1ZQVGNnLTZ0eS1FcXFSWHpCQ0dLQWt1Wk5Bcy1oR242QnR6NEh0WDl1UzJqeW5nODM5VzU3T0wxb0l3YTBHY0RqRjJsM3phRkE?oc=5)** `12-22 03:56` — Even more reasons for open weights models to succeed Reddit
+- [🆕 新增] **[zai-org/GLM-5.4 · Hugging Face - Reddit](https://news.google.com/rss/articles/CBMihAFBVV95cUxPdWRYcFdvU19YbG5LUkJmMjJabklaNTV5azJZNnBqcXFJbVZtQ2xveDBEZDUzNGNtMllIS05PNFBabjdiR3BjREFVcUR4ZWZ3WkFMbkNjQ0pIbkNQdlBOaEdHdGpyUkR3WDM5eXo2X0tETDROTHVJemRNTVVudUZxaC1uUHM?oc=5)** `12-23 22:05` — zai-org/GLM-5.4 · Hugging Face Reddit
+- [🔥 持续] **[thank god opus 5.6 stopped my "compute multiplier" - Reddit](https://news.google.com/rss/articles/CBMiowFBVV95cUxNUWFaQjhEMG1iQ0hmSTNPdklCa3NHTU4xX2w4N1poTllFMEpta1haNl9tcFRDaEcyMTVuTXl5Tmpkb2JoSHNhTnBuYy11bVM0YUdKYkZOZjNkLXJ0MktRZnJSSWFXTWZJcVl2YkFDNF9uWFp2ZUZyOFQ2enk5dWt1NGd5bEpldGxXXzhpQ3UweTJVYmFEUkhZajhuQzJJWDQxVFZJ?oc=5)** `12-22 05:20` — thank god opus 5.6 stopped my "compute multiplier" Reddit
 
 ### Reddit r/MachineLearning（6 条）
 
@@ -263,8 +263,8 @@
 
 - [🆕 新增] **[‘A Road to Foreclosure’: How the Immigration Crackdown Is Sinking Landlords - Reddit](https://news.google.com/rss/articles/CBMimgFBVV95cUxPUDk0TjgzY3A3R1p5amEtYU9QalZoSy1obG9Wb3RycVlidTc5bkFvQTZKaGxTLTdCM2ZUSmhkdjc2VkpsUGVPajlOX1lNUXRwaDVybzJVX0NOaDFOaEdvaEZGRTg3VTRIMkNEYVZzaXBQeGNaRXdDZHFyTnJLUEI5T2RLSUcxa2QzaHhseTFOQ0piR3kwWmRhelpR?oc=5)** `12-23 23:14` — ‘A Road to Foreclosure’: How the Immigration Crackdown Is Sinking Landlords Reddit
 - [🆕 新增] **[US jobless claims fall from 195,000 to 181,000 as four-week average hits 57-year low - Reddit](https://news.google.com/rss/articles/CBMiogFBVV95cUxPUWlSNnFJX19YQ3ZZX3BFN29kQU5wU1p1MEFEb1Y4ZWQ4MXpmWW5JZTlNNVJKd0FkMnBpeW5yMUFiZXQ5SlFyLTl5UExBY2xDQWRoLVppSG43dVRNTTBzQjNBSUVsRVhVZThoQ3I5RXAwVG9qVHNSVUxRRDdMM1lmTXdzNlhrcTl1V2JQZi15alRxOURTaEt3TGN1a2EyNEtzdXc?oc=5)** `12-23 22:26` — US jobless claims fall from 195,000 to 181,000 as four-week average hits 57-year low Reddit
+- [🆕 新增] **[China weighs broader rare earth export curbs in US chip bill showdown - Reddit](https://news.google.com/rss/articles/CBMiogFBVV95cUxQOVM1NEdnT0pLU2ZHNXg2RG5ZcVZzUVo5VlNuUzBfZWtEYzJkT2szWXVyTXRTaFY2c3Zpb1JSY2o4TmF6b2hfOURnTTN6OGdMdkJaaFotSDZBMm1JMC10X3pxS0FKZDZHeTY1WVZ2M3lRcjh1bjg5cVBZa3RZeFFXeWtpUlA2ejZySVpIYU1xRUhQMl81MTEwLXJSdXdEaHdYLWc?oc=5)** `12-23 21:36` — China weighs broader rare earth export curbs in US chip bill showdown Reddit
 - [🆕 新增] **[Issues for 2027: Housing Stuck in Neutral - Reddit](https://news.google.com/rss/articles/CBMimAFBVV95cUxOQmJ1QUctdFBxMlNlQjRZSGFaclFJZmNvbnE4UHNOMWVEeXd4YnlFZU1sZkhfdm5UMV9HeG9qaDdFNEFlMkZhUTNmZlR0VlJ6SGRzRVo0WjZrYVo3VWVuLUNwdzZOVXhSbGlkd2diejE3aGEyX0pQbDJTbFhKdnhoRlpXWF9QTlMxcGp0bGVpZDV4RkM5RXBhRQ?oc=5)** `12-23 20:45` — Issues for 2027: Housing Stuck in Neutral Reddit
-- [🆕 新增] **[South Korea announces plans to move central bank out of Seoul - Reddit](https://news.google.com/rss/articles/CBMiowFBVV95cUxQaW1RcjdZazI1cTBYU3hRUXVPNUliMF9KclhrdDdTU0FvdkE1UnhKaDJVNC14MVc0b083R0ZJVEx6WTloeFQ1dVRXdXBObkI2MnYxYktHMmdvM21Vc0FJbmJGSVRkWVY4clpmWXZYOEZNN0ZYWGtXNXRjVE5lcm5ISWtPbFlpLURRQ0NDb1hCWjhhZnAtdHQyQlFxbFcwbVcyTU9V?oc=5)** `12-23 11:56` — South Korea announces plans to move central bank out of Seoul Reddit
 - [🔥 持续] **[House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout - Reddit](https://news.google.com/rss/articles/CBMipAFBVV95cUxQOWFTOEJLNGJBQ3MwaDF6V1JXVzBwbS1weTJoQS1IM2dIY01SYU11eER2UG9SWXVoUnFtdjBiaVUwb242eHZTbUxwTklTalJJZ1VEWjBuT0J4NzlnMHFaaVVNZEpIN0ZNMzBJbk9uWmlueFFYS1o3aFEwT3VsUXBuNm1wcXFwdUhaWXBaSDlsb3RRZFJSYmFMNnBBNEREdWlUZ2M0dg?oc=5)** `12-22 05:48` — House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout Reddit
 - [🆕 新增] **[Fed's preferred inflation gauge was 3.8% in November, higher than expected - Reddit](https://news.google.com/rss/articles/CBMipAFBVV95cUxOaDc1ZnhYa29JMHV3Wmh5TnNTcU1VRVJYSnE2S0gtTDdQOVVCeENOdlV2QnB5VERjRG05Z1hTQXlIcVBTcjFCVHpmelV1dVZKclpaMFVveGNyVEhJeGU2RUxUamowR0xRSW1ud1cyQTVCZ0pnX0YzNVB0b3lyczhWQXE2a2cxN3JseF9OZjRjTDFpQnJLejh2amFIV1c3QnpUQ0dQUQ?oc=5)** `12-23 21:37` — Fed's preferred inflation gauge was 3.8% in November, higher than expected Reddit
 
@@ -272,16 +272,16 @@
 
 ### 华尔街见闻·日热榜（10 条）
 
-- [🔥 持续] **[华尔街见闻早餐FM-Radio ｜ 2026年12月23日](https://wallstreetcn.com/articles/3788713)** `阅读 103140 | 12-23 07:19`
-- [🔥 持续] **[芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌](https://wallstreetcn.com/articles/3788662)** `阅读 87084 | 12-23 07:30`
-- [🆕 新增] **[美国PCE巩固加息预期，美股开盘涨跌不一，10年期美债收益率维持5%上方，美油重挫近4%](https://wallstreetcn.com/articles/3788746)** `阅读 74016 | 12-23 22:50`
-- [🔥 持续] **[科技股暴跌之际，特朗普对芯片管制法案表达“保留意见”，市场猜测“他会用否决权吗？”](https://wallstreetcn.com/articles/3788719)** `阅读 68364 | 12-23 08:36`
-- [🆕 新增] **[美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息](https://wallstreetcn.com/articles/3788773)** `阅读 66006 | 12-23 23:33`
-- [🔥 持续] **[Anthropic研究加密货币抵御量子攻击，比特币急拉超7%](https://wallstreetcn.com/articles/3788712)** `阅读 60957 | 12-23 07:16`
-- [🆕 新增] **[人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步](https://wallstreetcn.com/articles/3788710)** `阅读 55260 | 12-23 05:57`
-- [🆕 新增] **[Anthropic一夜甩出222篇论文，密码学又大爆炸了](https://wallstreetcn.com/articles/3788718)** `阅读 46026 | 12-23 08:25`
-- [🆕 新增] **[明年拟狂买2500亿美元芯片！SpaceX成英伟达最大客户，撑起后者三分之一预期营收](https://wallstreetcn.com/articles/3788762)** `阅读 45279 | 12-23 19:06`
-- [🔥 持续] **[中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮爆炸，油价大涨4%](https://wallstreetcn.com/articles/3788702)** `阅读 40293 | 12-23 06:33`
+- [🔥 持续] **[华尔街见闻早餐FM-Radio ｜ 2026年12月23日](https://wallstreetcn.com/articles/3788713)** `阅读 103248 | 12-23 07:19`
+- [🔥 持续] **[芯片股拖累美股下挫，纳指跌超1%终结四连涨，原油涨超3%，黄金三连跌](https://wallstreetcn.com/articles/3788662)** `阅读 87192 | 12-23 07:30`
+- [🆕 新增] **[美国PCE巩固加息预期，美股开盘涨跌不一，10年期美债收益率维持5%上方，美油重挫近4%](https://wallstreetcn.com/articles/3788746)** `阅读 75456 | 12-23 22:50`
+- [🔥 持续] **[科技股暴跌之际，特朗普对芯片管制法案表达“保留意见”，市场猜测“他会用否决权吗？”](https://wallstreetcn.com/articles/3788719)** `阅读 68544 | 12-23 08:36`
+- [🆕 新增] **[美国11月核心PCE同比加速至3.4%，创三年新高！市场继续押注1月加息](https://wallstreetcn.com/articles/3788773)** `阅读 66933 | 12-23 23:33`
+- [🔥 持续] **[Anthropic研究加密货币抵御量子攻击，比特币急拉超7%](https://wallstreetcn.com/articles/3788712)** `阅读 61047 | 12-23 07:16`
+- [🆕 新增] **[人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步](https://wallstreetcn.com/articles/3788710)** `阅读 55674 | 12-23 05:57`
+- [🆕 新增] **[明年拟狂买2500亿美元芯片！SpaceX成英伟达最大客户，撑起后者三分之一预期营收](https://wallstreetcn.com/articles/3788762)** `阅读 46215 | 12-23 19:06`
+- [🆕 新增] **[Anthropic一夜甩出222篇论文，密码学又大爆炸了](https://wallstreetcn.com/articles/3788718)** `阅读 46179 | 12-23 08:25`
+- [🔥 持续] **[中东局势升级！胡塞武装称对沙特发动三轮袭击，伊朗称四艘油轮爆炸，油价大涨4%](https://wallstreetcn.com/articles/3788702)** `阅读 40401 | 12-23 06:33`
 
 ### 华尔街见闻·全球要闻（10 条）
 
@@ -299,7 +299,12 @@
 ### 财联社·核心电报（15 条）
 
 - [🆕 新增] **[Anthropic股价上涨9.5% 总市值再次站上2万亿美元](https://api3.cls.cn/share/article/2570959?os=web&sv=7.7.5&app=CailianpressWeb)** `🔴加红要闻 | 12-23 23:09` — 【Anthropic股价上涨9.5% 总市值再次站上2万亿美元】财联社12月23日电，Anthropic股价上涨9.5%，报150.961美元/股，总市值报2.00万亿美元。
-- [🆕 新增] **[山西新绛化工厂爆炸 目前已救出9人](https://api3.cls.cn/share/article/2571020?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:24` — 【山西新绛化工厂爆炸 目前已救出9人】财联社12月24日电，从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。
+- [🆕 新增] **[乌拉圭宣布明年1月1日起对中国公民实施免签政策](https://api3.cls.cn/share/article/2571025?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:51` — 【乌拉圭宣布明年1月1日起对中国公民实施免签政策】财联社12月24日电，乌拉圭政府发布行政决定，宣布自2027年1月1日起，对持有含有芯片的普通护照、以旅游或商务为目的短期赴乌的中国公民实施免签政策。根据该决定，符合免…
+- [🆕 新增] **[OpenAI发布新一轮动画技术预览 展示旗下Voyager项目中的GPT-Ada模型的动画创作能力](https://api3.cls.cn/share/article/2571024?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:47` — 【OpenAI发布新一轮动画技术预览 展示旗下Voyager项目中的GPT-Ada模型的动画创作能力】财联社12月24日电，OpenAI官网发布新一轮动画技术预览，展示旗下Voyager项目中的GPT-Ada模型的动画…
+- [🆕 新增] **[财联社12月24日电，惠誉评级称，2027年全球信用展望总体温和，但深层不确定性犹存。](https://api3.cls.cn/share/article/2571023?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:47`
+- [🆕 新增] **[芬兰称在东部边境领空击落一个不明飞行物](https://api3.cls.cn/share/article/2571022?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:34` — 【芬兰称在东部边境领空击落一个不明飞行物】财联社12月24日电，芬兰国防军23日说，芬兰空军当天在芬东部边境领空击落一个不明飞行物，该飞行物可能是无人机或导弹。芬兰国防军当天发布的最新通报说，该飞行物于当地时间11时1…
+- [🆕 新增] **[伊朗称两艘油轮在霍尔木兹海峡触雷起火](https://api3.cls.cn/share/article/2571021?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:29` — 【伊朗称两艘油轮在霍尔木兹海峡触雷起火】财联社12月24日电，伊朗伊斯兰革命卫队海军表示，两艘分别位于霍尔木兹海峡以东和以西的油轮，在进行原油船对船转运作业时触雷爆炸，并引发猛烈火灾。伊朗伊斯兰革命卫队海军警告，凡选择…
+- [🆕 新增] **[山西新绛化工厂爆炸 目前已救出9人](https://api3.cls.cn/share/article/2571020?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:24` — 【山西新绛化工厂爆炸 目前已救出9人】财联社12月24日电，从山西省运城市新绛县相关部门了解到，德鑫化工有限公司发生爆炸，工厂当班15人，目前已救出9人。救援正在紧张进行。 （央视新闻）
 - [🆕 新增] **[财联社12月24日电，惠誉称新兴欧洲和中亚地区2027年信用前景总体中性；北美信用展望在人工智能驱动的增长与利率上升之间](https://api3.cls.cn/share/article/2571019?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:24`
 - [🆕 新增] **[财联社12月24日电，日产重启与本田合并谈判。](https://api3.cls.cn/share/article/2571018?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:21`
 - [🆕 新增] **[财联社12月24日电，加拿大公共雇员工会(CUPE)消息，加拿大北方航空乘务员批准新合同，首年平均工资涨幅达30%。](https://api3.cls.cn/share/article/2571016?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 01:14`
@@ -308,11 +313,6 @@
 - [🆕 新增] **[欧股主要指数收盘普涨](https://api3.cls.cn/share/article/2571013?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 00:40` — 【欧股主要指数收盘普涨】财联社12月24日电，欧股主要指数收盘普涨，英国富时100指数涨0.97%，法国CAC40指数涨1.05%，德国DAX30指数涨1.44%，富时意大利MIB指数涨1.10%。
 - [🆕 新增] **[山西运城新绛县一厂区发生爆炸 已致2人死亡](https://api3.cls.cn/share/article/2571012?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 00:37` — 【山西运城新绛县一厂区发生爆炸 已致2人死亡】财联社12月24日电，12月23日22时10分左右山西运城新绛经济技术开发区新绛德鑫化工有限公司发生爆炸，目前至少造成2人死亡。 （央视新闻）
 - [🆕 新增] **[财联社12月24日电，美国财政部拍卖四个月期国债，得标利率4.435%，投标倍数2.96。](https://api3.cls.cn/share/article/2571010?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 00:33`
-- [🆕 新增] **[财联社12月24日电，美国能源信息署消息，墨西哥湾沿岸炼油厂最新一周开工率升至历史高位。](https://api3.cls.cn/share/article/2571009?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 00:29`
-- [🆕 新增] **[乌称俄军持续袭击基辅 已致6死多伤](https://api3.cls.cn/share/article/2571007?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 00:25` — 【乌称俄军持续袭击基辅 已致6死多伤】财联社12月24日电，乌克兰基辅市市长克利奇科通报称，自22日晚以来，俄军使用各类无人机和导弹持续袭击乌克兰首都基辅，当地住宅楼及其他基础设施等遭到破坏。克利奇科称，仅23日白天，…
-- [🆕 新增] **[应对恶劣天气 美国新泽西州将进入紧急状态](https://api3.cls.cn/share/article/2570999?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 00:03` — 【应对恶劣天气 美国新泽西州将进入紧急状态】财联社12月24日电，美国新泽西州州长米姬·谢里尔宣布，该州将于当天22时起进入全州紧急状态，以应对未来两天可能出现的强降雨、大风及洪水等恶劣天气。谢里尔在当天上午举行的新闻…
-- [🆕 新增] **[财联社12月24日电，俄罗斯截至12月21日当周年初至今消费者价格上涨7.82%。](https://api3.cls.cn/share/article/2570998?os=web&sv=7.7.5&app=CailianpressWeb)** `12-24 00:02`
-- [🆕 新增] **[山西运城新绛县一厂区发生爆炸 救援力量赴现场处置](https://api3.cls.cn/share/article/2570990?os=web&sv=7.7.5&app=CailianpressWeb)** `12-23 23:45` — 【山西运城新绛县一厂区发生爆炸 救援力量赴现场处置】财联社12月23日电，从山西省运城市相关部门获悉，12月23日22时许，运城市新绛县一厂区发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调…
 
 ### 36氪·商业与创投（10 条）
 
@@ -321,10 +321,10 @@
 - [🆕 新增] **[36Kr 直播 - 36Kr](https://news.google.com/rss/articles/CBMiXkFVX3lxTFBVZTJVRGh2Qk82UGxzNTNKZjRfRm9hQlJKTDVOZWYtczl3WlFfSDJFclVaWTltb0o4QkVqTFRmQm9BOXlXamFkQVJRMjZZMjlGdkh5Vk54Rno3elA5WlE?oc=5)** `12-23 19:48` — 36Kr 直播 36Kr
 - [🔥 持续] **[预约直播 - 36Kr](https://news.google.com/rss/articles/CBMiVEFVX3lxTE5QTm5ONEtmb2ZseHV4QVR4WDRpbXlxaG1TT0toTmVwbWR4U3ZkenNFSDFLOEpveTV1aHJZNEpleVYzemlVRjlhVFVFbHd5cnFsVXBOcg?oc=5)** `12-22 18:29` — 预约直播 36Kr
 - [🔥 持续] **[Hesheng Technology has successively completed two rounds of financing, Series A1 and Series A2. - 36Kr](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TMFpXRlVoalFKek53UDNEUm9uamxHM3dtV0dPUktwSy1OWXVidFdzcGNMdWF5OHhwMXV3bW4wanZDN3dwTld5MnUyQlRqOXVHNlBHY3BuUTFHOVp3Q0xVUg?oc=5)** `12-22 18:10` — Hesheng Technology has successively completed two rounds of financing, Series A1 and Series A2. 36Kr
-- [🆕 新增] **[中国互联网金融协会发布两项团体标准 - 36Kr](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11V2VzZUpwczJ2UW9vUFI4bDdiR04xeW05VFY1SlRqc25mX3BNd3JadEk2S0hFN3Fhb2Vvd01YN2hBMy1xMkxhZE9KTFJVTzNobnZET01Ca0Y?oc=5)** `12-22 21:21` — 中国互联网金融协会发布两项团体标准 36Kr
 - [🔥 持续] **[36氪项目新势榜第31期｜第二期创意项目征集赛TOP10揭晓，具身智能、AI租房等创新项目集中亮相 - 36Kr](https://news.google.com/rss/articles/CBMiU0FVX3lxTE5zUGNIMjlSVkltQW9wX1VQNDk1OS1xZEZNVjZYdDdnTkxJUUo3S2xMajJldDhkRVlmZFlLMDl3MGFBdmhHYUFDQVJGTHJPZUNDZzhj?oc=5)** `12-22 02:31` — 36氪项目新势榜第31期｜第二期创意项目征集赛TOP10揭晓，具身智能、AI租房等创新项目集中亮相 36Kr
 - [🔥 持续] **[The DRAM market is expected to expand, and 10 storage chip concept stocks have recorded net financing purchases of more than 100 million yu…](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UV2ptMWtoOUFLblV2TVM2VW9WMFBRYVZDd1hOaFdiamxHSEozZi1haU9ZeUd3NlpRcV9KQlUxZHlkbTR2Z21PeGN1dGtwUkhYdEI0clBtX1BtY05BbjJnUA?oc=5)** `12-22 16:54` — The DRAM market is expected to expand, and 10 storage chip concept stocks have recorded net financing purchas…
 - [🆕 新增] **[DRAM市场预期扩容，12月以来10只存储芯片概念股获融资净买入超1亿元 - 36Kr](https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rYWc2U25NSUNSRTZhYk12VHpHVjY3SGZEWFdFOFBJeXZid05fU2NZZ1RFZnRGYVYweVcxQ083UDNZR2hqZ0doNHpCZW5hWWpYM2tTNE1UdDlMdGh2d2pKWA?oc=5)** `12-22 16:54` — DRAM市场预期扩容，12月以来10只存储芯片概念股获融资净买入超1亿元 36Kr
+- [🆕 新增] **[中国互联网金融协会发布两项团体标准 - 36Kr](https://news.google.com/rss/articles/CBMiWEFVX3lxTE11V2VzZUpwczJ2UW9vUFI4bDdiR04xeW05VFY1SlRqc25mX3BNd3JadEk2S0hFN3Fhb2Vvd01YN2hBMy1xMkxhZE9KTFJVTzNobnZET01Ca0Y?oc=5)** `12-22 21:21` — 中国互联网金融协会发布两项团体标准 36Kr
 - [🆕 新增] **[„Hesheng Technology“ hat aufeinanderfolgend die beiden Finanzierungsrunden A1 und A2 abgeschlossen. - 36Kr](https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mYTNfSXloeTE2WWlEdGNyWEZHZWZKcDRsSGVsclRyUXY0YTNvYnVQNFBHb3U3U2toLU15VGtvWl81cWVRVFJidXQzcUc4am5hN1gxUmNITDlnM1Y4bWxDUw?oc=5)** `12-22 18:10` — „Hesheng Technology“ hat aufeinanderfolgend die beiden Finanzierungsrunden A1 und A2 abgeschlossen. 36Kr
 
 ### 钛媒体·商业与科技（8 条）
@@ -343,7 +343,7 @@
 - [🆕 新增] **[马上评｜让世界看见“我们的节日”](https://www.thepaper.cn/newsDetail_forward_34767544)** `互动 103 | 12-23 13:02` — 澎湃评论
 - [🔥 持续] **[美国著名导演、演员克林特·伊斯特伍德去世，享年96岁](https://www.thepaper.cn/newsDetail_forward_34766856)** `互动 1340 | 12-23 10:05` — 有戏
 - [🔥 持续] **[外资集体出手上海“扫楼”？更多外资“正积极寻找机会”](https://www.thepaper.cn/newsDetail_forward_34759084)** `互动 50 | 12-23 06:52` — 地产界
-- [🆕 新增] **[郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”](https://www.thepaper.cn/newsDetail_forward_34770350)** `互动 47 | 12-23 19:07` — 一号专案
+- [🆕 新增] **[郭二娃被执行死刑：曾从看守所脱逃，“纸面服刑”](https://www.thepaper.cn/newsDetail_forward_34770350)** `互动 50 | 12-23 19:07` — 一号专案
 - [🔥 持续] **[八部门发文支持民营企业参与国家重大项目建设，基础设施、新兴产业、未来产业等是重点领域](https://www.thepaper.cn/newsDetail_forward_34763541)** `互动 53 | 12-23 07:16` — 财经上下游
 - [🔥 持续] **[马上测｜拆解高仿假黄金：能蒙过光谱仪，火熔检测现原形](https://www.thepaper.cn/newsDetail_forward_34761179)** `互动 106 | 12-23 07:41` — 澎湃质量观
 - [🆕 新增] **[两家在华日资企业擅自大量出口金属镓，商务部对其作出行政处罚](https://www.thepaper.cn/newsDetail_forward_34768389)** `互动 103 | 12-23 13:04` — 自贸区连线
@@ -355,21 +355,21 @@
 
 ### 知乎热榜（15 条）
 
-- [🆕 新增] **[成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？](https://www.zhihu.com/question/2118671348075713768)** `629 万热度` — 12 月 21 日，四川天府新区相关部门发布联合公告，经专家鉴定，市民在成都华阳街道发现的古钱币为唐代铜钱，属一般文物。官方呼吁捡拾市民于 2026 年 12 月 31 日前主动上交，逾期将依法追究责任。‌‌成都市民下…
-- [🆕 新增] **[女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？](https://www.zhihu.com/question/2118728539071570388)** `435 万热度` — 据媒体报道，12 月 21 日，网友发视频反映，在浙江温州苍南县灵溪镇公园路中国建设银行准备存入 12 万元时，柜员两次清点均显示 118300 元，少 1700 元。 该网友称，当时她坚持金额无误，并让陪同家人进入柜…
-- [🆕 新增] **[八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？](https://www.zhihu.com/question/2118760250358621812)** `217 万热度` — 记者今天从国家发展改革委了解到，八部门近日联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，鼓励民营企业参与国家重大项目建设。 方案提出，着力拓展民营企业投资空间，不仅鼓励民营企业参与「沙戈荒」等新能…
-- [🆕 新增] **[Deepseek V4.1-Flash-1214 好用吗？](https://www.zhihu.com/question/2116164721233622700)** `198 万热度` — 我看最近挺火的这个模型好用吗？
-- [🆕 新增] **[明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？](https://www.zhihu.com/question/2117207175315579434)** `188 万热度` — 随着 AI 数据中心建设加速，HBM 、 DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供应趋紧、价格上行。为控制物料成本、缓解供应风险，部分手机厂商开始把从废旧主板拆下的回收存储芯片…
-- [🆕 新增] **[马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？](https://www.zhihu.com/question/2118878249480632084)** `174 万热度` — 据 @CCTV 国际时讯 消息，阿根廷布宜诺斯艾利斯省圣伊西德罗法院 12 月 22 日就足球名宿迭戈·马拉多纳死亡案件作出裁决，其医疗团队 6 名成员被判过失杀人罪成立，量刑 3 年至 10 年不等。 2020 年…
-- [🆕 新增] **[中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？](https://www.zhihu.com/question/2119010909972719116)** `173 万热度` — 中国半导体行业协会公开发声，呼吁业界同仁不要再抱有任何幻想，外部挑战越大越要坚定信心、团结协同发展。在外部管制持续收紧的背景下，国内半导体产业链上下游可以通过哪些具体方式实现高效协同突破？ 引用来源：中国半导体行业协会…
-- [🆕 新增] **[董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？](https://www.zhihu.com/question/2040848980054111703)** `173 万热度`
-- [🆕 新增] **[身体不舒服了，使劲饿一下，就感觉到会好多，饥饿对健康有好处吗？](https://www.zhihu.com/question/2113395296172519713)** `172 万热度` — 身体不舒服了，使劲饿一下，就感觉到会好多。
-- [🆕 新增] **[山西运城新绛县一厂区发生爆炸，周围多个建筑窗户被震碎，目前情况怎么样？爆炸原因可能是什么？](https://www.zhihu.com/question/2119213703216227419)** `172 万热度` — 记者从山西省运城市相关部门获悉，12 月 23 日 22 时许，运城市新绛县一厂区发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调集周边救援力量赶赴现场增援。 ​​​更多资讯请下载央视新闻客…
-- [🆕 新增] **[郑州 9 岁和 16 岁孩子相继确诊肾衰竭，家长该如何引导孩子养成健康习惯？](https://www.zhihu.com/question/2111396490602201748)** `158 万热度` — 郑州 9 岁和 16 岁孩子相继确诊肾衰竭 医生：常年吃垃圾食品 经常熬夜打游戏郑州 9 岁和 16 岁孩子相继确诊肾衰竭，医生：他们都爱吃垃圾食品、经常熬夜；一旦确诊，要进行终身治疗，一年要打 300 多针
-- [🆕 新增] **[外国网友送修 96GB 内存电脑，折腾四个月却因内存涨价只能重新配到 32GB，这样的售后合理吗？](https://www.zhihu.com/question/2116633910323046255)** `142 万热度` — 快科技 12 月 15 日消息，网友 haydenmac1819 近日分享了自己的一台 NZXT 整机售后经历，为了修好一台配备 96GB DDR5 内存的工作站，他与客服沟通了 4 个月、往来 70 封邮件，最终却只…
-- [🆕 新增] **[上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？](https://www.zhihu.com/question/2118721138108916437)** `127 万热度` — 《上海市出租汽车条例》自 12 月 20 日起施行。一出租车司机发布视频称，「单子响个不停，连上厕所的功夫都没有。一天上班 12 个小时，跑了近 800 块钱，好好干的话，一天 1000 块钱打底，有跑商务车的，一天都…
-- [🆕 新增] **[尊界调查结果发布，对中国汽车行业造成了多大损失？](https://www.zhihu.com/question/2118284852596417809)** `123 万热度` — 尊界因设计导致刹车踏板断裂，对中国汽车行业造成了多大损失？
-- [🆕 新增] **[如何评价美国国会通过《2026 年出口管制现代化法案》，会带来什么影响？](https://www.zhihu.com/question/2118742464123107147)** `118 万热度` — 新华社北京 12 月 22 日电 针对近日美国国会审议通过《2026 年出口管制现代化法案》，商务部新闻发言人 22 日表示，美此举泛化「国家安全」，严重破坏国际经贸秩序。美法案将商业芯片、通用算力、人工智能正常研发等…
+- [🆕 新增] **[成都市民捞鱼发现古钱币，官方呼吁捡拾市民主动上交，逾期将依法追究责任，对此，你怎么看？](https://www.zhihu.com/question/2118671348075713768)** `583 万热度` — 12 月 21 日，四川天府新区相关部门发布联合公告，经专家鉴定，市民在成都华阳街道发现的古钱币为唐代铜钱，属一般文物。官方呼吁捡拾市民于 2026 年 12 月 31 日前主动上交，逾期将依法追究责任。‌‌成都市民下…
+- [🆕 新增] **[女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？](https://www.zhihu.com/question/2118728539071570388)** `474 万热度` — 据媒体报道，12 月 21 日，网友发视频反映，在浙江温州苍南县灵溪镇公园路中国建设银行准备存入 12 万元时，柜员两次清点均显示 118300 元，少 1700 元。 该网友称，当时她坚持金额无误，并让陪同家人进入柜…
+- [🆕 新增] **[八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？](https://www.zhihu.com/question/2118760250358621812)** `237 万热度` — 记者今天从国家发展改革委了解到，八部门近日联合印发《关于完善民营企业参与国家重大项目建设长效机制的实施方案》，鼓励民营企业参与国家重大项目建设。 方案提出，着力拓展民营企业投资空间，不仅鼓励民营企业参与「沙戈荒」等新能…
+- [🆕 新增] **[山西运城新绛县一厂区发生爆炸，周围多个建筑窗户被震碎，目前情况怎么样？爆炸原因可能是什么？](https://www.zhihu.com/question/2119213703216227419)** `236 万热度` — 记者从山西省运城市相关部门获悉，12 月 23 日 22 时许，运城市新绛县一厂区发生爆炸，现场伴随较大火势与浓烟，周围多个建筑窗户被震碎，当地消防应急部门调集周边救援力量赶赴现场增援。 ​​​更多资讯请下载央视新闻客…
+- [🆕 新增] **[Deepseek V4.1-Flash-1214 好用吗？](https://www.zhihu.com/question/2116164721233622700)** `195 万热度` — 我看最近挺火的这个模型好用吗？
+- [🆕 新增] **[明年或有超 5000 万部全新手机用上二手存储芯片，如何看待新机未拆封，内存芯片却可能已在旧手机上使用过？](https://www.zhihu.com/question/2117207175315579434)** `194 万热度` — 随着 AI 数据中心建设加速，HBM 、 DRAM 需求持续增长，存储厂商将先进产能优先投向服务器和 AI 应用，通用内存供应趋紧、价格上行。为控制物料成本、缓解供应风险，部分手机厂商开始把从废旧主板拆下的回收存储芯片…
+- [🆕 新增] **[中国半导体行业呼吁业界放弃幻想、团结协同发展，当前我国半导体行业发展现状具体如何？](https://www.zhihu.com/question/2119010909972719116)** `185 万热度` — 中国半导体行业协会公开发声，呼吁业界同仁不要再抱有任何幻想，外部挑战越大越要坚定信心、团结协同发展。在外部管制持续收紧的背景下，国内半导体产业链上下游可以通过哪些具体方式实现高效协同突破？ 引用来源：中国半导体行业协会…
+- [🆕 新增] **[董卓进京时只带了三千人，为什么满朝文武没人敢站出来反抗？](https://www.zhihu.com/question/2040848980054111703)** `180 万热度`
+- [🆕 新增] **[身体不舒服了，使劲饿一下，就感觉到会好多，饥饿对健康有好处吗？](https://www.zhihu.com/question/2113395296172519713)** `177 万热度` — 身体不舒服了，使劲饿一下，就感觉到会好多。
+- [🆕 新增] **[马拉多纳死亡案 6 名医护被判过失杀人罪获刑 3 至 10 年，该判罚核心依据是什么？](https://www.zhihu.com/question/2118878249480632084)** `175 万热度` — 据 @CCTV 国际时讯 消息，阿根廷布宜诺斯艾利斯省圣伊西德罗法院 12 月 22 日就足球名宿迭戈·马拉多纳死亡案件作出裁决，其医疗团队 6 名成员被判过失杀人罪成立，量刑 3 年至 10 年不等。 2020 年…
+- [🆕 新增] **[郑州 9 岁和 16 岁孩子相继确诊肾衰竭，家长该如何引导孩子养成健康习惯？](https://www.zhihu.com/question/2111396490602201748)** `165 万热度` — 郑州 9 岁和 16 岁孩子相继确诊肾衰竭 医生：常年吃垃圾食品 经常熬夜打游戏郑州 9 岁和 16 岁孩子相继确诊肾衰竭，医生：他们都爱吃垃圾食品、经常熬夜；一旦确诊，要进行终身治疗，一年要打 300 多针
+- [🆕 新增] **[外国网友送修 96GB 内存电脑，折腾四个月却因内存涨价只能重新配到 32GB，这样的售后合理吗？](https://www.zhihu.com/question/2116633910323046255)** `138 万热度` — 快科技 12 月 15 日消息，网友 haydenmac1819 近日分享了自己的一台 NZXT 整机售后经历，为了修好一台配备 96GB DDR5 内存的工作站，他与客服沟通了 4 个月、往来 70 封邮件，最终却只…
+- [🆕 新增] **[上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？](https://www.zhihu.com/question/2118721138108916437)** `128 万热度` — 《上海市出租汽车条例》自 12 月 20 日起施行。一出租车司机发布视频称，「单子响个不停，连上厕所的功夫都没有。一天上班 12 个小时，跑了近 800 块钱，好好干的话，一天 1000 块钱打底，有跑商务车的，一天都…
+- [🆕 新增] **[尊界调查结果发布，对中国汽车行业造成了多大损失？](https://www.zhihu.com/question/2118284852596417809)** `125 万热度` — 尊界因设计导致刹车踏板断裂，对中国汽车行业造成了多大损失？
+- [🆕 新增] **[如何评价美国国会通过《2026 年出口管制现代化法案》，会带来什么影响？](https://www.zhihu.com/question/2118742464123107147)** `122 万热度` — 新华社北京 12 月 22 日电 针对近日美国国会审议通过《2026 年出口管制现代化法案》，商务部新闻发言人 22 日表示，美此举泛化「国家安全」，严重破坏国际经贸秩序。美法案将商业芯片、通用算力、人工智能正常研发等…
 
 ### 少数派·效率与数码（8 条）
 
@@ -428,13 +428,13 @@
 - [🆕 新增] **[多地延长职工医保最低缴费年限](https://m.baidu.com/s?word=%E5%A4%9A%E5%9C%B0%E5%BB%B6%E9%95%BF%E8%81%8C%E5%B7%A5%E5%8C%BB%E4%BF%9D%E6%9C%80%E4%BD%8E%E7%BC%B4%E8%B4%B9%E5%B9%B4%E9%99%90&sa=fyb_news)**
 - [🆕 新增] **[国家级都市圈再+1](https://m.baidu.com/s?word=%E5%9B%BD%E5%AE%B6%E7%BA%A7%E9%83%BD%E5%B8%82%E5%9C%88%E5%86%8D%2B1&sa=fyb_news)**
 - [🆕 新增] **[高能同步辐射光源通过国家验收](https://m.baidu.com/s?word=%E9%AB%98%E8%83%BD%E5%90%8C%E6%AD%A5%E8%BE%90%E5%B0%84%E5%85%89%E6%BA%90%E9%80%9A%E8%BF%87%E5%9B%BD%E5%AE%B6%E9%AA%8C%E6%94%B6&sa=fyb_news)**
-- [🆕 新增] **[男子想一夜暴富 偷4万元彩票刮到天亮](https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C+%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE&sa=fyb_news)**
 - [🆕 新增] **[4架无人机抬棺上山 当地：不违反规定](https://m.baidu.com/s?word=4%E6%9E%B6%E6%97%A0%E4%BA%BA%E6%9C%BA%E6%8A%AC%E6%A3%BA%E4%B8%8A%E5%B1%B1+%E5%BD%93%E5%9C%B0%EF%BC%9A%E4%B8%8D%E8%BF%9D%E5%8F%8D%E8%A7%84%E5%AE%9A&sa=fyb_news)**
+- [🆕 新增] **[男子想一夜暴富 偷4万元彩票刮到天亮](https://m.baidu.com/s?word=%E7%94%B7%E5%AD%90%E6%83%B3%E4%B8%80%E5%A4%9C%E6%9A%B4%E5%AF%8C+%E5%81%B74%E4%B8%87%E5%85%83%E5%BD%A9%E7%A5%A8%E5%88%AE%E5%88%B0%E5%A4%A9%E4%BA%AE&sa=fyb_news)**
 - [🆕 新增] **[山西运城一厂区发生爆炸](https://m.baidu.com/s?word=%E5%B1%B1%E8%A5%BF%E8%BF%90%E5%9F%8E%E4%B8%80%E5%8E%82%E5%8C%BA%E5%8F%91%E7%94%9F%E7%88%86%E7%82%B8&sa=fyb_news)**
 - [🆕 新增] **[刘德华演唱会唱嗨了忘记走位](https://m.baidu.com/s?word=%E5%88%98%E5%BE%B7%E5%8D%8E%E6%BC%94%E5%94%B1%E4%BC%9A%E5%94%B1%E5%97%A8%E4%BA%86%E5%BF%98%E8%AE%B0%E8%B5%B0%E4%BD%8D&sa=fyb_news)**
 - [🆕 新增] **[中国明星侧颜火到海外](https://m.baidu.com/s?word=%E4%B8%AD%E5%9B%BD%E6%98%8E%E6%98%9F%E4%BE%A7%E9%A2%9C%E7%81%AB%E5%88%B0%E6%B5%B7%E5%A4%96&sa=fyb_news)**
-- [🆕 新增] **[居民类养老金中位数125元](https://m.baidu.com/s?word=%E5%B1%85%E6%B0%91%E7%B1%BB%E5%85%BB%E8%80%81%E9%87%91%E4%B8%AD%E4%BD%8D%E6%95%B0125%E5%85%83&sa=fyb_news)**
-- [🆕 新增] **[李斌谈折叠方向盘：折叠起来干嘛](https://m.baidu.com/s?word=%E6%9D%8E%E6%96%8C%E8%B0%88%E6%8A%98%E5%8F%A0%E6%96%B9%E5%90%91%E7%9B%98%EF%BC%9A%E6%8A%98%E5%8F%A0%E8%B5%B7%E6%9D%A5%E5%B9%B2%E5%98%9B&sa=fyb_news)**
+- [🆕 新增] **[一天赚多少？脆皮捏捏老板笑而不语](https://m.baidu.com/s?word=%E4%B8%80%E5%A4%A9%E8%B5%9A%E5%A4%9A%E5%B0%91%EF%BC%9F%E8%84%86%E7%9A%AE%E6%8D%8F%E6%8D%8F%E8%80%81%E6%9D%BF%E7%AC%91%E8%80%8C%E4%B8%8D%E8%AF%AD&sa=fyb_news)**
+- [🆕 新增] **[珍爱网被罚109.5万元](https://m.baidu.com/s?word=%E7%8F%8D%E7%88%B1%E7%BD%91%E8%A2%AB%E7%BD%9A109.5%E4%B8%87%E5%85%83&sa=fyb_news)**
 
 ---
-*Generated automatically by Global Daily Radar at 2026-12-24 01:24:59 Asia/Shanghai.*
+*Generated automatically by Global Daily Radar at 2026-12-24 01:52:21 Asia/Shanghai.*
